@@ -1,1 +1,1 @@
-Welcome to the markable wiki!
+[Usage examples](https://github.com/chrome/markable/wiki/Usage-examples)
